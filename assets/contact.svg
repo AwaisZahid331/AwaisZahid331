@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="t">
+  <title id="t">Let's get your AI system into production. Email zahidawais31@gmail.com</title>
+  <style>text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }</style>
+  <clipPath id="c"><rect width="1200" height="220" rx="16"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="220" fill="#10231f"/>
+    <g fill="none" stroke="#2b4a42" stroke-width="1.5">
+      <g transform="translate(-130 0)">
+        <path d="M-20 150C60 140 90 90 160 70S270 20 300 -20"/>
+        <path d="M-20 190C80 180 120 125 195 102S320 40 350 -20"/>
+        <path d="M-20 240C100 220 150 160 230 134S370 60 400 -20"/>
+      </g>
+      <path d="M1220 70C1140 80 1110 130 1040 150S930 200 900 240"/>
+      <path d="M1220 30C1120 40 1080 95 1005 118S880 180 850 240"/>
+      <path d="M1220 110C1160 120 1130 160 1075 178S990 210 965 240"/>
+    </g>
+    <text x="600" y="92" text-anchor="middle" font-size="40" font-weight="700" letter-spacing="-.5" fill="#f4f1e8">Let's get your AI system into production</text>
+    <rect x="420" y="126" width="360" height="52" rx="8" fill="#f5b942"/>
+    <text x="600" y="160" text-anchor="middle" font-size="23" font-weight="600" fill="#10231f">zahidawais31@gmail.com</text>
+  </g>
+</svg>
