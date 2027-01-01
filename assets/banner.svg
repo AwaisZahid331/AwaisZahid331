@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t">
+  <title id="t">Awais Zahid, Forward Deployed Engineer</title>
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .go { stroke-dasharray: 10 12; animation: go 2.4s linear infinite; }
+    @keyframes go { to { stroke-dashoffset: -44; } }
+    @media (prefers-reduced-motion: reduce) { .go { animation: none; } }
+  </style>
+  <clipPath id="c"><rect width="1200" height="360" rx="16"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="360" fill="#10231f"/>
+    <g fill="none" stroke="#2b4a42" stroke-width="1.5">
+      <path d="M700 380C690 290 760 250 830 235S960 150 1010 90 1130 10 1220 20"/>
+      <path d="M640 380C630 270 720 215 800 198S920 120 970 55 1080-20 1220-25"/>
+      <path d="M760 380C755 315 810 285 870 270S1000 185 1050 128 1150 60 1220 62"/>
+      <path d="M825 380C825 340 865 320 915 305S1040 222 1090 168 1170 108 1220 106"/>
+      <path d="M895 380C900 360 925 350 960 338S1075 260 1125 210 1190 158 1220 152"/>
+    </g>
+    <text x="64" y="146" font-size="76" font-weight="700" letter-spacing="-2" fill="#f4f1e8">Awais Zahid</text>
+    <text x="67" y="200" font-size="34" font-weight="600" fill="#f5b942">Forward Deployed Engineer</text>
+    <text x="67" y="262" font-size="23" fill="#c3d0ca">I take AI agents and full stack products</text>
+    <text x="67" y="294" font-size="23" fill="#c3d0ca">from a rough problem to live in production.</text>
+    <path class="go" d="M742 286C800 270 800 226 862 214S950 170 984 140 1050 92 1092 82" fill="none" stroke="#f5b942" stroke-width="4" stroke-linecap="round"/>
+    <g fill="#10231f" stroke="#f5b942" stroke-width="4">
+      <circle cx="742" cy="286" r="9"/><circle cx="862" cy="214" r="9"/><circle cx="984" cy="140" r="9"/>
+    </g>
+    <circle cx="1092" cy="82" r="13" fill="#f5b942"/>
+    <g font-size="21" font-weight="600" fill="#f4f1e8">
+      <text x="762" y="312">Understand</text><text x="882" y="240">Prototype</text>
+      <text x="1004" y="166">Integrate</text><text x="1092" y="52" text-anchor="middle">Deploy</text>
+    </g>
+  </g>
+</svg>
