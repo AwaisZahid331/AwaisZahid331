@@ -1,70 +1,40 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="Awais Zahid | Full Stack AI Developer" width="100%" />
-</div>
+<img src="./assets/banner.svg" alt="Awais Zahid, Forward Deployed Engineer. I take AI agents and full stack products from a rough problem to live in production." width="100%">
 
-<div align="center">
-  <a href="https://awaiszahiddev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-awaiszahiddev.vercel.app-ff5c97?style=for-the-badge&logo=vercel&logoColor=white&labelColor=170a14" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/awais-zahid133"><img src="https://img.shields.io/badge/LinkedIn-awais--zahid133-ff5c97?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=170a14" alt="LinkedIn"></a>
-  <a href="mailto:zahidawais31@gmail.com"><img src="https://img.shields.io/badge/Email-zahidawais31@gmail.com-ff5c97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=170a14" alt="Email"></a>
-  <a href="https://app.pxengine.ai"><img src="https://img.shields.io/badge/Live-app.pxengine.ai-ff5c97?style=for-the-badge&logo=rocket&logoColor=white&labelColor=170a14" alt="PXEngine"></a>
-  <img src="https://komarev.com/ghpvc/?username=awaiszahid331&color=ff5c97&style=flat-square&label=Profile+Views" alt="Visitors">
-</div>
+I'm a Forward Deployed Engineer based in Lahore, Pakistan, with 3 years of production experience across AI agents, backend, frontend and cloud. I build LLM systems that plug into the tools a business already uses, and I stay with them through deployment.
 
-<br/>
+**[Portfolio](https://awaiszahiddev.vercel.app)** · **[LinkedIn](https://linkedin.com/in/awais-zahid133)** · **[zahidawais31@gmail.com](mailto:zahidawais31@gmail.com)**
 
-<div align="center">
-  <img src="./assets/about.svg" alt="About: Full Stack AI Developer in Lahore. Software Engineer at CBSOL, Team Lead on PXEngine. Builds multi-agent workflows, RAG pipelines and AI-integrated full stack apps on AWS." width="100%" />
-</div>
+## What I do
 
-<br/>
+- **Agents and automation:** multi-agent workflows with tool use, orchestration and recovery when a step fails
+- **Retrieval:** RAG pipelines that ground model answers in real data
+- **Integration:** APIs, third-party services and MCP servers connected to existing systems
+- **Delivery:** full stack apps taken from prototype to AWS
 
-<div align="center">
-  <img src="./assets/stack.svg" alt="Stack: LangChain, LangGraph, OpenAI, Claude API, Gemini API, RAG, Pinecone, PyTorch, React, Next.js, TypeScript, Tailwind, Redux, Node.js, Express, Python, FastAPI, NestJS, MongoDB, PostgreSQL, AWS, Docker, GitHub Actions, Claude Code, Cursor, MCP Servers, Copilot" width="100%" />
-</div>
+## Selected work
 
-<br/>
+### [PXEngine](https://app.pxengine.ai)
 
-<div align="center">
-  <img src="./assets/h-projects.svg" alt="Things I've shipped" width="100%" />
-</div>
+Led the team that built a multi-agent platform automating influencer marketing workflows end to end. Four coordinated agents and third-party integrations, deployed on AWS, with **60% faster execution**.
 
-<div align="center">
-  <a href="https://app.pxengine.ai"><img src="./assets/project-pxengine.svg" alt="PXEngine: multi-agent workflow automation on Claude, 60% faster execution across 4 agents. Live at app.pxengine.ai" width="100%" /></a>
-</div>
+`Next.js` `Python` `FastAPI` `Claude API` `LangChain` `AWS`
 
-<div align="center">
-  <a href="https://awaiszahiddev.vercel.app"><img src="./assets/project-careerpilot.svg" alt="CareerPilot: AI job search agent" width="49%" /></a>
-  <a href="https://awaiszahiddev.vercel.app"><img src="./assets/project-waveform.svg" alt="Waveform Vision: 3D reconstruction on AWS" width="49%" /></a>
-</div>
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **CareerPilot** | Job search agent that flags fraudulent postings and ranks 100+ listings per session against a candidate's profile | Next.js, Gemini, LangChain, LangSmith |
+| **Waveform Vision** | 3D infrastructure reconstruction and geolocation mapping from large point clouds, with GPU inference under 1 second | Python, FastAPI, PyTorch, AWS |
+| **TheOneAcademy** | Learning platform with role-based access, serving 500+ concurrent users | React, Node.js, PostgreSQL, Drizzle |
+| **ChefBasil** | Meal planner with RAG recipe retrieval and automatic grocery lists | React, Node.js, MongoDB, OpenAI |
 
-<div align="center">
-  <a href="https://awaiszahiddev.vercel.app"><img src="./assets/project-chefbasil.svg" alt="ChefBasil: RAG meal planner" width="49%" /></a>
-  <a href="https://awaiszahiddev.vercel.app"><img src="./assets/project-theoneacademy.svg" alt="TheOneAcademy: full stack LMS" width="49%" /></a>
-</div>
+## Toolbox
 
-<br/>
+| | |
+| :-- | :-- |
+| **AI** | LangChain, LangGraph, Claude API, OpenAI, Gemini, RAG, Pinecone, PyTorch, MCP |
+| **Backend** | Python, FastAPI, Node.js, Express, NestJS |
+| **Frontend** | React, Next.js, TypeScript, Tailwind, Redux |
+| **Data and cloud** | PostgreSQL, MongoDB, AWS, Docker, GitHub Actions |
 
-<div align="center">
-  <img src="./assets/h-stats.svg" alt="GitHub activity" width="100%" />
-</div>
+## Work with me
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=awaiszahid331&show_icons=true&hide_border=true&bg_color=170a14&title_color=ff5c97&icon_color=ff5c97&text_color=d9b8c8" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=awaiszahid331&layout=compact&hide_border=true&bg_color=170a14&title_color=ff5c97&text_color=d9b8c8" width="49%" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=awaiszahid331&hide_border=true&background=170a14&ring=ff5c97&fire=ff5c97&currStreakLabel=ff5c97&sideLabels=d9b8c8&currStreakNum=ffffff&sideNums=ffffff&dates=9c7f8d&stroke=3a1a2c" width="70%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="mailto:zahidawais31@gmail.com"><img src="./assets/footer.svg" alt="Let's build something that works in production. zahidawais31@gmail.com" width="100%" /></a>
-</div>
-
-<div align="center">
-  <a href="https://awaiszahiddev.vercel.app"><img src="https://img.shields.io/badge/View_My_Work-ff5c97?style=for-the-badge&logo=vercel&logoColor=white&labelColor=170a14" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/awais-zahid133"><img src="https://img.shields.io/badge/Let's_Connect-ff5c97?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=170a14" alt="LinkedIn"></a>
-  <a href="mailto:zahidawais31@gmail.com"><img src="https://img.shields.io/badge/Send_a_Message-ff5c97?style=for-the-badge&logo=gmail&logoColor=white&labelColor=170a14" alt="Email"></a>
-</div>
+Open to Forward Deployed Engineer roles, remote freelance work and AI consulting. Email me at [zahidawais31@gmail.com](mailto:zahidawais31@gmail.com).
