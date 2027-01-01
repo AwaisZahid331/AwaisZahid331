@@ -28,12 +28,13 @@ Led the team that built a multi-agent platform automating influencer marketing w
 
 ## Toolbox
 
-| | |
+| Area | Tools |
 | :-- | :-- |
 | **AI** | LangChain, LangGraph, Claude API, OpenAI, Gemini, RAG, Pinecone, PyTorch, MCP |
 | **Backend** | Python, FastAPI, Node.js, Express, NestJS |
 | **Frontend** | React, Next.js, TypeScript, Tailwind, Redux |
-| **Data and cloud** | PostgreSQL, MongoDB, AWS, Docker, GitHub Actions |
+| **Data and cloud** | PostgreSQL, MongoDB, AWS, Modal, Docker, GitHub Actions |
+| **Workflows and monitoring** | Temporal, Sentry, web scrapers |
 
 ## Work with me
 
