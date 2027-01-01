@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t">
+  <title id="t">Have a workflow that needs an AI agent? Email zahidawais31@gmail.com</title>
+  <style>text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }</style>
+  <rect width="1200" height="170" rx="18" fill="#2447f9"/>
+  <text x="60" y="78" font-size="38" font-weight="700" letter-spacing="-1" fill="#ffffff">Have a workflow that</text>
+  <text x="60" y="122" font-size="38" font-weight="700" letter-spacing="-1" fill="#ffffff">needs an AI agent?</text>
+  <rect x="740" y="50" width="400" height="70" rx="10" fill="#ffe14d"/>
+  <text x="940" y="94" text-anchor="middle" font-size="27" font-weight="700" fill="#10194d">zahidawais31@gmail.com</text>
+</svg>
