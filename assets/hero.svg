@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="t">
+  <title id="t">Awais Zahid, Forward Deployed Engineer. 3 years in production, 60% faster workflows, 500+ concurrent users, under 1 second GPU inference.</title>
+  <style>text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }</style>
+  <clipPath id="c"><rect width="1200" height="480" rx="18"/></clipPath>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="480" fill="#2447f9"/>
+    <rect y="346" width="1200" height="134" fill="#ffffff"/>
+    <text x="60" y="82" font-size="32" font-weight="600" fill="#ffffff">Awais Zahid</text>
+    <text x="1140" y="82" text-anchor="end" font-size="26" fill="#ffffff">Lahore, Pakistan</text>
+    <text x="54" y="192" font-size="98" font-weight="700" letter-spacing="-3" fill="#ffffff">Forward Deployed</text>
+    <text x="54" y="290" font-size="98" font-weight="700" letter-spacing="-3" fill="#ffe14d">Engineer</text>
+    <text x="1140" y="254" text-anchor="end" font-size="28" fill="#ffffff">I take AI agents from</text>
+    <text x="1140" y="290" text-anchor="end" font-size="28" fill="#ffffff">prototype to production.</text>
+    <g fill="#10194d" font-size="46" font-weight="700" letter-spacing="-1">
+      <text x="60" y="412">3 years</text><text x="345" y="412">60%</text><text x="630" y="412">500+</text><text x="915" y="412">&lt; 1 sec</text>
+    </g>
+    <g fill="#3a4270" font-size="23">
+      <text x="60" y="448">in production</text><text x="345" y="448">faster workflows</text><text x="630" y="448">concurrent users</text><text x="915" y="448">GPU inference</text>
+    </g>
+  </g>
+</svg>
